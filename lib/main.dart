@@ -37,8 +37,34 @@ class MyWidget extends StatelessWidget {
         ),
         centerTitle: true,
       ),
-      body: Text('welcome to fuck'
-          ' you world '),
+      body: Padding(
+        padding: const EdgeInsets.all(20),
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+
+         // Text('welcome to the roots'),
+         //Text('welcome to the roots'),
+          //Text('welcome to the roots'),
+
+            Card(
+              elevation: 10,
+
+              shape: RoundedRectangleBorder(
+                  borderRadius:BorderRadius.circular(20)
+              ),
+             // borderRadius:BorderRadius.circular(20),
+
+              shadowColor:Colors.blueAccent.withOpacity(0.3),
+              child: Text('welcome to neat roots'),
+
+      ),
+
+
+
+],
+        ),
+      ),
     );
   }
 }
